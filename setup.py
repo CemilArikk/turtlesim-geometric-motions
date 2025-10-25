@@ -20,9 +20,10 @@ setup(
     tests_require=['pytest'],
     entry_points={
         'console_scripts': [
-            "test_node = my_robot_controller.my_first_node:main",
-            "draw_circle = my_robot_controller.draw_circle:main",
-            "axis_move_controller = my_robot_controller.axis_move_controller:main",
+           'test_node = my_robot_controller.my_first_node:main',
+           'draw_circle = my_robot_controller.draw_circle:main',
+           'axis_move_controller = my_robot_controller.axis_move_controller:main',
+           'multi_spawn = my_robot_controller.turtlebot_multi_spawn:main',
         ],
     },
 )
