@@ -24,6 +24,7 @@ setup(
            'draw_circle = my_robot_controller.draw_circle:main',
            'axis_move_controller = my_robot_controller.axis_move_controller:main',
            'multi_spawn = my_robot_controller.turtlebot_multi_spawn:main',
+           'turtles_fill = my_robot_controller.turtles_fill:main',
         ],
     },
 )
